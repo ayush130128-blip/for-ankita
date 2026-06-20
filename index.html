@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forever Starts With You ❤️</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Segoe UI',sans-serif;
+background:linear-gradient(135deg,#ffd6e7,#ffe9f3,#fff5fa);
+min-height:100vh;
+overflow-x:hidden;
+color:#444;
+}
+
+.container{
+width:90%;
+max-width:1000px;
+margin:auto;
+padding:30px 0;
+}
+
+.hero{
+text-align:center;
+padding:80px 20px;
+}
+
+.hero h1{
+font-size:3rem;
+color:#ff4f81;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:1.1rem;
+color:#666;
+}
+
+.glass{
+background:rgba(255,255,255,0.55);
+backdrop-filter:blur(15px);
+padding:30px;
+border-radius:25px;
+box-shadow:0 10px 35px rgba(0,0,0,.08);
+margin-top:30px;
+}
+
+.typing-box{
+font-size:1.15rem;
+line-height:1.9;
+min-height:180px;
+}
+
+.section-title{
+text-align:center;
+font-size:2rem;
+margin:40px 0 20px;
+color:#ff4f81;
+}
+
+.letter{
+line-height:2;
+font-size:1.05rem;
+}
+
+.reasons{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+margin-top:20px;
+}
+
+.reason-card{
+background:white;
+padding:15px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.05);
+transition:.3s;
+}
+
+.reason-card:hover{
+transform:translateY(-5px);
+}
+
+.secret-btn{
+display:block;
+margin:40px auto;
+padding:15px 30px;
+border:none;
+border-radius:50px;
+background:#ff4f81;
+color:white;
+font-size:1rem;
+cursor:pointer;
+}
+
+.secret-message{
+display:none;
+margin-top:20px;
+text-align:center;
+font-size:1.1rem;
+line-height:2;
+}
+
+.footer{
+text-align:center;
+margin:60px 0 20px;
+color:#777;
+}
+
+.heart{
+position:fixed;
+bottom:-20px;
+animation:float 8s linear infinite;
+pointer-events:none;
+}
+
+@keyframes float{
+0%{
+transform:translateY(0);
+opacity:1;
+}
+100%{
+transform:translateY(-110vh);
+opacity:0;
+}
+}
+
+.cursor{
+display:inline-block;
+animation:blink .7s infinite;
+}
+
+@keyframes blink{
+50%{
+opacity:0;
+}
+}
+
+.photo-frame{
+display:flex;
+justify-content:center;
+margin-bottom:25px;
+}
+
+.photo-frame img{
+width:220px;
+height:220px;
+object-fit:cover;
+border-radius:50%;
+border:6px solid rgba(255,255,255,0.9);
+box-shadow:0 0 25px rgba(255,79,129,0.4);
+transition:0.4s;
+}
+
+.photo-frame img:hover{
+transform:scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="hero">
+    <div class="photo-frame">
+    <img src="Ankita.jpg" alt="Madam Ji">
+</div>
+<h1>Forever Starts With You ❤️</h1>
+<p>A small corner of the internet made especially for Madam Ji 🌹</p>
+</div>
+
+<div class="glass">
+<div class="typing-box">
+<span id="typing"></span>
+<span class="cursor">|</span>
+</div>
+</div>
+
+<h2 class="section-title">💌 A Letter For You</h2>
+
+<div class="glass letter">
+
+<p>
+Dear Madam Ji ❤️,
+<br><br>
+
+Kabhi-kabhi kuch log zindagi mein itni khamoshi se khaas ban jaate hain
+ki unke liye likhe gaye lafz bhi kam lagne lagte hain.
+
+Baccha, aap unhi logon mein se ek hain.
+
+Aapki smile, aapka nature aur aapki presence ordinary moments ko bhi
+special bana deti hai.
+
+Yeh website koi badi cheez nahi hai,
+bas ek chhoti si koshish hai aapko yeh batane ki
+ki aap bahut special hain.
+
+🌹❤️✨
+
+</p>
+
+</div>
+
+<h2 class="section-title">❤️ 100 Reasons Why You're Special</h2>
+
+<div class="reasons" id="reasonsContainer">
+</div>
+
+<button class="secret-btn" onclick="showSecret()">
+Open Secret Message ❤️
+</button>
+
+<div class="glass secret-message" id="secretMessage">
+
+<p>
+
+Agar is website ka ek hi purpose hai,
+toh woh yeh hai ki jab bhi aap ise dekhein,
+aapko yaad rahe ki duniya mein ek insaan aisa bhi hai
+jo aapki khushi ki parwah karta hai.
+
+Aap hamesha special rahengi.
+
+❤️🌹✨
+
+</p>
+
+</div>
+
+<div class="footer">
+
+<p>
+Meri Pyari Ankita Ji ❤️
+<br>
+Miss You So Much Baccha 🥺🌹
+<br><br>
+Aap hamesha mere dil ke sabse khaas kone mein rahengi. ❤️
+<br><br>
+— Ayush ✨
+</p>
+
+</div>
+<script>
+
+// Typing Animation
+
+const text = `Dear Madam Ji ❤️
+
+Kabhi-kabhi kuch log zindagi mein itni khamoshi se khaas ban jaate hain ki unke liye lafz kam pad jaate hain.
+
+Baccha, aap unhi logon mein se ek hain. 🌹
+
+Yeh website bas ek chhoti si koshish hai aapko yeh batane ki ki aap kitni special hain. ❤️✨`;
+
+let i = 0;
+
+function typeWriter(){
+    if(i < text.length){
+        document.getElementById("typing").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typeWriter, 45);
+    }
+}
+
+typeWriter();
+
+
+// 100 Reasons Generator
+
+const reasonsContainer = document.getElementById("reasonsContainer");
+
+const reasons = [];
+
+for(let i=1; i<=99; i++){
+    reasons.push(`${i}. Because you make the world feel a little brighter. ❤️`);
+}
+
+reasons.push("100. Kyunki aap, sirf aap hain. Aur wahi kaafi hai. ❤️");
+
+reasons.forEach(reason=>{
+    const card = document.createElement("div");
+    card.classList.add("reason-card");
+    card.innerHTML = reason;
+    reasonsContainer.appendChild(card);
+});
+
+
+// Secret Message
+
+function showSecret(){
+    const box = document.getElementById("secretMessage");
+
+    if(box.style.display === "block"){
+        box.style.display = "none";
+    }else{
+        box.style.display = "block";
+        box.scrollIntoView({
+            behavior:"smooth"
+        });
+    }
+}
+
+
+// Floating Hearts
+
+function createHeart(){
+
+    const heart = document.createElement("div");
+
+    heart.classList.add("heart");
+
+    heart.innerHTML = "❤️";
+
+    heart.style.left = Math.random()*100 + "vw";
+
+    heart.style.fontSize =
+        (15 + Math.random()*25) + "px";
+
+    heart.style.animationDuration =
+        (5 + Math.random()*5) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },10000);
+}
+
+setInterval(createHeart, 500);
+
+</script>
+
+</body>
+</html>
